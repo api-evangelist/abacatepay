@@ -93,7 +93,7 @@ Everything profiled for AbacatePay is published on APIs.io rather than in this r
 - [AbacatePay Stores API](https://apis.io/apis/abacatepay/abacatepay-stores-api/) — The Stores API from AbacatePay — 2 operation(s) for stores.
 - [AbacatePay Subscriptions API](https://apis.io/apis/abacatepay/abacatepay-subscriptions-api/) — The Subscriptions API from AbacatePay — 9 operation(s) for subscriptions.
 - [AbacatePay Transparents API](https://apis.io/apis/abacatepay/abacatepay-transparents-api/) — The Transparents API from AbacatePay — 6 operation(s) for transparents.
-- [AbacatePay Subaccounts API](https://apis.io/apis/abacatepay/abacatepay-subaccounts-api/) — The Subaccounts API from AbacatePay — 4 operation(s) for subaccounts.
+- [AbacatePay Subaccounts API](https://apis.io/apis/abacatepay/abacatepay-subaccounts-api/) — The Subaccounts API from AbacatePay, for subaccounts.
 
 ### Published properties
 
@@ -117,7 +117,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [AbacatePay Agentic Access](https://apis.io/agentic-access/abacatepay/abacatepay-agentic-access/)
 
-#### JSON Schema (34)
+#### JSON Schema (35)
 
 The data models the API reads and writes.
 
@@ -145,8 +145,8 @@ The data models the API reads and writes.
 - [RefundRequestPaymentLink](https://apis.io/schemas/abacatepay/abacatepay-refund-request-payment-link/)
 - [RefundResponse](https://apis.io/schemas/abacatepay/abacatepay-refund-response/)
 - [Store](https://apis.io/schemas/abacatepay/abacatepay-store/)
-- [Subscription](https://apis.io/schemas/abacatepay/abacatepay-subscription/)
-- …and 9 more published on APIs.io
+- [SubAccount](https://apis.io/schemas/abacatepay/abacatepay-sub-account/)
+- …and 10 more published on APIs.io
 
 #### JSON-LD (1)
 
