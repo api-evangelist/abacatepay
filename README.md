@@ -93,11 +93,17 @@ Everything profiled for AbacatePay is published on APIs.io rather than in this r
 - [AbacatePay Stores API](https://apis.io/apis/abacatepay/abacatepay-stores-api/) — The Stores API from AbacatePay — 2 operation(s) for stores.
 - [AbacatePay Subscriptions API](https://apis.io/apis/abacatepay/abacatepay-subscriptions-api/) — The Subscriptions API from AbacatePay — 9 operation(s) for subscriptions.
 - [AbacatePay Transparents API](https://apis.io/apis/abacatepay/abacatepay-transparents-api/) — The Transparents API from AbacatePay — 6 operation(s) for transparents.
-- [AbacatePay Webhooks API](https://apis.io/apis/abacatepay/abacatepay-webhooks-api/) — The Webhooks API from AbacatePay — 4 operation(s) for webhooks.
+- [AbacatePay Subaccounts API](https://apis.io/apis/abacatepay/abacatepay-subaccounts-api/) — The Subaccounts API from AbacatePay — 4 operation(s) for subaccounts.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Abacatepay Webhooks](https://apis.io/asyncapis/abacatepay/abacatepay-webhooks/)
 
 #### MCP servers (1)
 
@@ -110,6 +116,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [AbacatePay Agentic Access](https://apis.io/agentic-access/abacatepay/abacatepay-agentic-access/)
+
+#### JSON Schema (34)
+
+The data models the API reads and writes.
+
+- [BankStatementItem](https://apis.io/schemas/abacatepay/abacatepay-bank-statement-item/)
+- [Billing](https://apis.io/schemas/abacatepay/abacatepay-billing/)
+- [BillingResponse](https://apis.io/schemas/abacatepay/abacatepay-billing-response/)
+- [BoletoFine](https://apis.io/schemas/abacatepay/abacatepay-boleto-fine/)
+- [BoletoInterest](https://apis.io/schemas/abacatepay/abacatepay-boleto-interest/)
+- [Coupon](https://apis.io/schemas/abacatepay/abacatepay-coupon/)
+- [CouponResponse](https://apis.io/schemas/abacatepay/abacatepay-coupon-response/)
+- [CreateBillingRequest](https://apis.io/schemas/abacatepay/abacatepay-create-billing-request/)
+- [CreateCouponRequest](https://apis.io/schemas/abacatepay/abacatepay-create-coupon-request/)
+- [CreateCustomerRequest](https://apis.io/schemas/abacatepay/abacatepay-create-customer-request/)
+- [CreatePixQrCodeRequest](https://apis.io/schemas/abacatepay/abacatepay-create-pix-qr-code-request/)
+- [CreateWithdrawRequest](https://apis.io/schemas/abacatepay/abacatepay-create-withdraw-request/)
+- [Customer](https://apis.io/schemas/abacatepay/abacatepay-customer/)
+- [CustomerResponse](https://apis.io/schemas/abacatepay/abacatepay-customer-response/)
+- [PaginationCursor](https://apis.io/schemas/abacatepay/abacatepay-pagination-cursor/)
+- [PixQrCodeResponse](https://apis.io/schemas/abacatepay/abacatepay-pix-qr-code-response/)
+- [PixQRCode](https://apis.io/schemas/abacatepay/abacatepay-pix-qrcode/)
+- [PixStatus](https://apis.io/schemas/abacatepay/abacatepay-pix-status/)
+- [PixTransaction](https://apis.io/schemas/abacatepay/abacatepay-pix-transaction/)
+- [Product](https://apis.io/schemas/abacatepay/abacatepay-product/)
+- [RefundRequest](https://apis.io/schemas/abacatepay/abacatepay-refund-request/)
+- [RefundRequestPaymentLink](https://apis.io/schemas/abacatepay/abacatepay-refund-request-payment-link/)
+- [RefundResponse](https://apis.io/schemas/abacatepay/abacatepay-refund-response/)
+- [Store](https://apis.io/schemas/abacatepay/abacatepay-store/)
+- [Subscription](https://apis.io/schemas/abacatepay/abacatepay-subscription/)
+- …and 9 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Abacatepay Context](https://apis.io/jsonld/abacatepay/abacatepay-context/)
 
 #### Collections (6)
 
@@ -159,34 +202,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.abacatepay.com)
 - [Documentation](https://docs.abacatepay.com)
+- [Pricing](https://www.abacatepay.com/pricing)
+- [Changelog](https://docs.abacatepay.com/pages/changelog)
 - [Blog](https://www.abacatepay.com/blog)
 - [GitHub](https://github.com/AbacatePay)
 
 ## API Evangelist rating
 
-**Kin Score 30.6** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 23.6** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 51.9 |
-| Contract governance | 13.6 |
-| Operational transparency | 9.5 |
+| Discoverability | 68.3 |
+| Contract quality | 30.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 4.3 |
+| Access clarity | 5.3 |
 
-**Agent readiness 51.5** — agent-ready (gated down from agent-native)
+**Agent readiness 42.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | documented (partial credit) |
+| Reversibility Documented | — |
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | verified |
+| OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -198,14 +243,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | paginated |
-| Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | yes |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
-**Regulatory alignment 5.4** — Payments
+**Regulatory alignment 10.7** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/abacatepay/](https://apis.io/providers/abacatepay/).
 
